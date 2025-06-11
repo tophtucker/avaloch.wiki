@@ -1,4 +1,4 @@
-# Red Lion Inn
+## Red Lion Inn
 https://www.redlioninn.com/
 - Stay
 - Offers
@@ -22,7 +22,7 @@ Footer:
 - [Moments](https://www.redlioninn.com/blog)
 - [Contact](https://www.redlioninn.com/contact)
 
-# Deer Mountain Inn
+## Deer Mountain Inn
 https://www.deermountaininn.com/
 - Hotel
   - Accommodations
@@ -45,7 +45,7 @@ https://www.deermountaininn.com/
 - Press
 - Book online [CTA]
 
-# Prospect
+## Prospect
 https://www.prospectberkshires.com/
 - Cabins
 - Cliff House ↗
@@ -55,9 +55,9 @@ https://www.prospectberkshires.com/
   - The Berkshires
 - About
 - Book
-- Shop
+- Shop ↗
 
-# Race Brook Lodge
+## Race Brook Lodge
 https://rblodge.com/
 - Lodging
   - Guest Rooms
